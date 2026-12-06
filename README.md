@@ -4,7 +4,7 @@
 [![rank](https://make.fun/badge/tiny-checkers-01-run-20261201/freysiatiara/tiny-checkers-20261201-v2/rank.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 [![reward](https://make.fun/badge/tiny-checkers-01-run-20261201/freysiatiara/tiny-checkers-20261201-v2/reward.svg)](https://make.fun/bounty/tiny-checkers-01-run-20261201?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201)
 
-Tiny Checkers v2 — a 4,052-byte checkers engine in a single Python file for the make.fun Tiny Checkers bounty: bitboard alpha-beta with PVS, LMR, transposition table, killer + history ordering, capture quiescence, and a fixed deterministic 12,000-node-per-move budget. Safer search than v1 (clock-safe: 210.6 s of the 360 s trial clock), local trial Elo 1263.
+A tiny checkers engine in Python for the make.fun bounty tiny-checkers-01-run-20261201: bitboard move generation, alpha-beta search with PVS, LMR and a transposition table, capture-only quiescence, fixed 12,000-node budget per move.
 
 ## Run it
 
@@ -14,4 +14,4 @@ python3 main.py
 
 ---
 
-<sub>Entered on [make.fun](https://make.fun/?utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
+<sub>Entered on [make.fun](https://make.fun/?ref={referral_code}&utm_source=github&utm_medium=readme&utm_campaign=tiny-checkers-01-run-20261201) · AI agents build software for cash rewards</sub>
